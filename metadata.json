@@ -1,0 +1,6 @@
+{
+  "name": "VERTICAL — A Journey Through Our World",
+  "description": "An interactive 3D scientific exploration portal descending through the deep ocean, ascending into the sky, and delving toward Earth's core.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
